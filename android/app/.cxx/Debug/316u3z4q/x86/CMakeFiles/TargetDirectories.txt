@@ -1,0 +1,2 @@
+D:/Society/KRS AppDev/News_Aggregator/spark/android/app/.cxx/Debug/316u3z4q/x86/CMakeFiles/edit_cache.dir
+D:/Society/KRS AppDev/News_Aggregator/spark/android/app/.cxx/Debug/316u3z4q/x86/CMakeFiles/rebuild_cache.dir
