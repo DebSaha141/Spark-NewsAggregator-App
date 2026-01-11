@@ -2,7 +2,7 @@
 
 ## Overview
 
-Spark is a modern, sleek news aggregator application built with Flutter, designed to provide users with a seamless and informative news reading experience. Leveraging the power of the NewsCatcher API, Spark brings you the latest news from around the globe at your fingertips.
+Spark is a modern, sleek news aggregator application built with Flutter, designed to provide users with a seamless and informative news reading experience. 
 
 ## 🌟 Features
 
